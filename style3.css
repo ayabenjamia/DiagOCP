@@ -1,0 +1,705 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background: #3c7ec6;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: white;
+    padding: 8px 12px;
+    transition: background 0.3s, border-radius 0.3s;
+}
+
+.nav-links li a:hover {
+    background: rgba(255,255,255,0.2);
+    border-radius: 5px;
+}
+
+.nav-links li a.btn {
+    background: white;
+    color: #3c7ec6;
+    border-radius: 5px;
+}
+
+.nav-links li a.btn:hover {
+    background: #f1f1f1;
+}
+
+.hero {
+    background-image: url('https://cf-assets.www.cloudflare.com/slt3lc6tev37/4BeTN9IMGB3XNMcyYyd7S1/e5951d6e601ab32c365865a6eade51c4/Theinternetisthenewcorporatenetwork.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px 120px 20px;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color:white;
+}
+/* Bouton Connexion فـ navbar */
+.navbar .btn-connexion {
+    background: #fff;       /* الخلفية بيضاء */
+    color: #3c7ec6;         /* النص بالأزرق */
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight:normal;
+    transition: background 0.3s, color 0.3s;
+}
+
+.navbar .btn-connexion:hover {
+    background: #f1f1f1;    /* خلفية رمادية فاتحة عند hover */
+    color: #000;            /* النص كيولي أسود عند hover */
+}
+
+.menu-compte {
+    position: relative;
+}
+
+.menu-compte .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    list-style: none;
+    padding: 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    min-width: 160px;
+}
+
+.menu-compte .submenu li a {
+    display: block;
+    padding: 8px 16px;
+    color: #3c7ec6;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.menu-compte .submenu li a:hover {
+    background: #f1f1f1;
+}
+
+.menu-compte:hover .submenu {
+    display: block;
+}
+
+/* Bouton Connexion داخل الـ form */
+.form-box .btn {
+  width: 100%;
+  padding: 12px;
+  background: #3c7ec6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.form-box .btn:hover {
+  background: #2a5c96;
+  transform: scale(1.02);
+}
+
+/* Formulaire box */
+.form-box {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3c7ec6;
+}
+
+/* Champs input */
+.form-box .input-group {
+  margin-bottom: 15px;
+}
+
+.form-box .input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.form-box .input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-box .input-group input:focus {
+  border-color: #3c7ec6;
+  outline: none;
+  box-shadow: 0px 0px 5px rgba(60,126,198,0.4);
+}
+
+/* Switch form (créer un compte) */
+.switch-form {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.switch-form a {
+  color: #3c7ec6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch-form a:hover {
+  text-decoration: underline;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #3c7ec6;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.feature {
+    flex: 1 1 200px;
+    margin: 20px;
+    text-align: center;
+}
+
+.feature img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.service-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: #fff;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.service-card img {
+    width: 80%;
+    height: 120px; /* صغرت الطول */
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Hero Section Techniciens */
+.hero-tech {
+    background-color: #3c7ec6;
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+    color: white;
+    text-align: center;
+
+}
+
+.hero-tech h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-tech p {
+    position: relative;
+    font-size: 1.2rem;
+}
+
+.hero-tech p::after {
+    content: "";
+    display: block;
+    width: 60px; /* عرض الخط */
+    height: 2px; /* سماكة الخط */
+    background-color: rgb(70, 145, 80); /* اللون */
+    margin: 12px auto 0; /* المسافة بين النص والخط */
+}
+
+/* Grid Techniciens */
+.techniciens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    padding: 50px;
+}
+
+.technicien-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.technicien-card:hover {
+    transform: translateY(-5px);
+}
+
+.technicien-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.technicien-card h3 {
+    color: #0077b6;
+    margin-bottom: 5px;
+}
+
+.technicien-card p {
+    margin: 5px 0;
+}
+
+/* ===== Contact Page - Same Style as Accueil & Techniciens ===== */
+.contact-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.contact-container h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #3c7ec6;
+}
+
+/* Two Column Layout */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Card Style (same as technicien-card) */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contact Form */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #238d53;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.contact-form button {
+    padding: 12px;
+    background: #238d53;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-form button:hover {
+    background: #0056b3;
+}
+
+/* Info + Map */
+.contact-info p {
+    margin: 8px 0;
+    color: #333;
+}
+.contact-info i {
+    color: ; /* نفس اللون ديال الموقع */
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.faq-item {
+    background-color: #fff; /* خلفية بيضاء */
+    border: 1px solid #ddd; /* إطار خفيف */
+    border-radius: 8px; /* الزوايا مدورة */
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05); /* ظل خفيف */
+}
+
+.faq-item h3 {
+    margin-top: 0;
+    color: #3c7ec6; /* لون العنوان */
+}
+
+.faq-item p {
+    margin: 0;
+    color: #555;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* FAQ Section */
+.faq.card h3 {
+    margin-top: 10px;
+    color: #0077b6;
+}
+
+.faq.card p {
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==== Hero Partenaires ==== */
+.hero-partenaires {
+    background: #3c7ec6; /* نفس لون الهيدر */
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-partenaires .hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero-partenaires h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero-partenaires p {
+    font-size: 1.2rem;
+}
+
+/* ==== Partenaires Section ==== */
+.partenaires {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.partenaires h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #004d40;
+}
+
+.partenaires-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive */
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.partenaire-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.partenaire-card img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.partenaire-card h3 {
+    font-size: 1.5rem;
+    color: #004d40;
+    margin-bottom: 10px;
+}
+
+.partenaire-card p {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Hover effect */
+.partenaire-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ----------- Section Créer un Compte ----------- */
+.form-section {
+    padding: 60px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #f9f9f9; /* نفس الخلفية العامة */
+}
+
+.form-container {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Colonne gauche - formulaire */
+.form-left {
+    flex: 1;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.form-left h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #2c3e50; /* نفس اللون لي عندك فالـheader */
+}
+
+.form-tech {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-tech label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-tech input,
+.form-tech select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+    transition: border 0.3s ease;
+}
+
+.form-tech input:focus,
+.form-tech select:focus {
+    border-color: #27ae60; /* خضر OCP */
+    outline: none;
+}
+
+/* Bouton */
+.form-tech button {
+    margin-top: 15px;
+    padding: 14px;
+    background: #27ae60;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.form-tech button:hover {
+    background: #219150;
+    transform: scale(1.03);
+}
+
+/* Colonne droite - avantages */
+.form-right {
+    flex: 1;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.form-right h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+.form-right ul {
+    list-style: none;
+    padding: 0;
+}
+
+.form-right li {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.8;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .form-container {
+        flex-direction: column;
+    }
+}
+
+footer {
+    background: #333;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #3c7ec6;
+}
+
+@media(max-width: 992px) {
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

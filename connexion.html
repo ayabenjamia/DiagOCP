@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Se connecter - DiagOCP</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+        <!-- Navbar -->
+    <header>
+        <div class="navbar">
+            <div class="logo">DiagOCP</div>
+            <ul class="nav-links">
+                <li><a href="Accueilll.html">Accueil</a></li>
+                <li><a href="technicienss.html">Techniciens</a></li>
+                <li><a href="partenaires.html">Partenaires</a></li>
+                <li><a href="contacter.html">Contacter-nous</a></li>
+                <li><a href="connexion.html" class="btn-connexion">Se connecter</a></li>
+            </ul>
+        </div>
+    </header>
+<div class="form-box">
+  <h2>Se connecter</h2>
+  <form action="connex.php" method="POST">
+    <div class="input-group">
+      <label for="email">Adresse Email</label>
+      <input type="email" id="email" name="adresse_email" required>
+    </div>
+    
+    <div class="input-group">
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password" name="mot_de_passe" required>
+    </div>
+
+    <button type="submit" class="btn">Connexion</button>
+  </form>
+
+  <!-- ✅ Ici l'option pour ceux qui n'ont pas de compte -->
+  <p class="switch-form">
+    Vous n’avez pas de compte ?  
+    <a href="creeruncompte.html" class="btn-link">Créer votre compte</a>
+  </p>
+</div>
+   <!-- Footer -->
+    <footer>
+        <p>
+             <a href="accueilll.html">Accueil</a> |
+      <a href="technicienss.html">Techniciens</a> |
+      <a href="partenaires.html">Partenaires</a>  |
+      <a href="contacter.html">Contacter-nous</a> |
+       <a href="connexion.html">Connexion</a>
+        </p>
+        <p>Email: support@reseau.com | Téléphone: 0712345678</p>
+        <p>© 2025 Gestion Réseau</p>
+    </footer>
+    </body>
+</html>
